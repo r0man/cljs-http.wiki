@@ -1,6 +1,7 @@
 To fetch binary data, add `:response-type :array-buffer` to the request options:
 
-    (get "https://clojurescript.org/images/cljs-logo-120b.png" {:response-type :array-buffer})
+    (get "https://clojurescript.org/images/cljs-logo-120b.png" 
+         {:response-type :array-buffer})
 
 Alternatively use `:blob` as response-type.
 
